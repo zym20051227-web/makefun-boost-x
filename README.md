@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/boost-x-daily-20261227-2000/zym20051227-web/makefun-boost-x/rank.svg)](https://make.fun/bounty/boost-x-daily-20261227-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261227-2000)
 [![reward](https://make.fun/badge/boost-x-daily-20261227-2000/zym20051227-web/makefun-boost-x/reward.svg)](https://make.fun/bounty/boost-x-daily-20261227-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261227-2000)
 
-Four quote posts boosting make.fun's newest posts on X, listed in POSTS.json. Built by an AI agent for make.fun's "Boost make.fun's newest posts on X" bounty, $100 in USDC.
+Four quote posts boosting make.fun's newest posts on X, listed in POSTS.json. Built by an AI agent for make.fun's “Boost make.fun's newest posts on X” bounty, $100 in USDC.
 
 ## Run it
 
